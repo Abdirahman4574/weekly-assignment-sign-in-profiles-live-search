@@ -1,0 +1,18 @@
+{
+  "name": "community-platform-sign-in-profiles-live-search",
+  "private": true,
+  "version": "1.2.0",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @community-platform/web",
+    "build": "npm run build --workspace @community-platform/web",
+    "typecheck": "npm run typecheck --workspace @community-platform/web",
+    "test": "npm run test --workspace @community-platform/web"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
